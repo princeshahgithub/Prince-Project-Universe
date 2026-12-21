@@ -38,7 +38,14 @@ for (const repo of repos) {
 check("eleven repositories claim", /eleven/i.test(html) && readme.includes("eleven finished repositories"));
 check("27 live demos claim", html.includes("27 live") && readme.includes("27 live demos"));
 check("40 explorer entries", html.includes('data-filter="All"') && html.includes('<span class="count">40</span>'));
-check("12 flagships", html.includes('id="flagship-toggle"') && html.includes('<span class="count">12</span>'));
+check("10 flagships", html.includes('id="flagship-toggle"') && html.includes('Flagships<span class="count">10</span>') && readme.includes("Flagships filter with 10 entries"));
+check("ten flagship claims", /ten flagship\s+projects/.test(html) && html.includes("Gold cards are the ten flagships"));
+check("no 12 flagship claim", !/12 flagships|twelve flagship/i.test(html + readme));
+check("java p11 not flagship", html.includes('["Java", 11, "AI Chatbot", false]'));
+check("java p12 not flagship", html.includes('["Java", 12, "Social Media App", false]'));
+check("java pillar no flagships", html.includes('lang: "Java", count: 12, flagships: 0'));
+check("c pillar flagships", html.includes('lang: "C", count: 10, flagships: 2'));
+check("cpp pillar flagships", html.includes('lang: "C++", count: 10, flagships: 3'));
 
 const demos = [
   "https://princeshahgithub.github.io/C-Projects/",

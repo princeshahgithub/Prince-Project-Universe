@@ -22,7 +22,7 @@ Live site: https://princeshahgithub.github.io/Prince-Project-Universe/
 
 - Three.js pillar scene for the C, Java, and C++ collections.
 - Search across 40 explorer entries.
-- Filters for every collection plus a Flagships filter with 12 entries.
+- Filters for every collection plus a Flagships filter with 10 entries.
 - Direct links to each repository and live demo where one exists.
 - Static site only. It links to demos and repositories; it does not run their servers, databases, payments, or accounts.
 
