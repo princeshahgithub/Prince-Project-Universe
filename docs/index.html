@@ -345,7 +345,7 @@
             </button>
           </div>
           <div class="stage-hint">
-            The <span class="gold">gold-edged blocks</span> at the top of each pillar are seven of the twelve flagship
+            The <span class="gold">gold-edged blocks</span> at the top of the C and C++ pillars are five of the ten flagship
             projects — OBLIVIONX-AI, EXPENSO, TypeLite, Apex-Gym, and BrewAndBean complete the set below.
             Tap a pillar or its label to filter the project explorer below.
           </div>
@@ -382,7 +382,6 @@
             <ul>
               <li><span>Live browser demos</span><span class="v">9</span></li>
               <li><span>Java lines</span><span class="v">8,814</span></li>
-              <li><span>Flagships</span><span class="v">P11 · P12</span></li>
               <li><span>Final audit</span><span class="v">No genuine flaws</span></li>
             </ul>
             <div class="links">
@@ -588,7 +587,7 @@
       <section aria-labelledby="explorer-heading" id="explorer">
         <div class="section-head">
           <h2 id="explorer-heading">Project explorer</h2>
-          <p class="section-note">32 ranked projects plus the eight newer collections — 40 entries. Gold cards are the twelve flagships.</p>
+          <p class="section-note">32 ranked projects plus the eight newer collections — 40 entries. Gold cards are the ten flagships.</p>
         </div>
         <div class="controls">
           <div class="search" id="search-wrap">
@@ -609,7 +608,7 @@
             <button type="button" class="filter-btn" data-filter="TypeLite" aria-pressed="false">TypeLite<span class="count">1</span></button>
             <button type="button" class="filter-btn" data-filter="Apex" aria-pressed="false">Apex<span class="count">1</span></button>
             <button type="button" class="filter-btn" data-filter="BrewAndBean" aria-pressed="false">BrewAndBean<span class="count">1</span></button>
-            <button type="button" class="filter-btn flagship-toggle" id="flagship-toggle" aria-pressed="false">Flagships<span class="count">12</span></button>
+            <button type="button" class="filter-btn flagship-toggle" id="flagship-toggle" aria-pressed="false">Flagships<span class="count">10</span></button>
           </div>
         </div>
         <p class="result-line" id="result-line" aria-live="polite"></p>
@@ -629,9 +628,10 @@
         TypeLite joined as the ninth repository and the enhanced JAVA P4
         Tic-Tac-Toe (PR #21, live verified) landed the same day. Apex-Gym then
         completed the set as the tenth repository and eleventh flagship.<br />
-        2026-12-21 — BrewAndBean joined as the eleventh repository and twelfth
+        2026-12-21 — BrewAndBean joined as the eleventh repository and a
         flagship: eleven repositories complete, 27 live demos, 40 explorer
-        entries, 12 flagships.<br />
+        entries. Java P11 AI Chatbot and P12 Social Media App were then removed
+        from the flagship list at Prince's direction, leaving 10 flagships.<br />
         EXPENSO is video-matched and matches the demo video: homepage Welcome to Expenso
         with Sign In and blue Sign Up, Google-only sign-in with no GitHub sign-in, opening
         dashboard Balance ₹27,431.01, Income ₹35,000, Expenses ₹10,968.99, Savings 68.7%,
@@ -709,8 +709,8 @@
           ["Java", 8, "E-commerce System", false],
           ["Java", 9, "Face Recognition Attendance", false],
           ["Java", 10, "Hotel Booking System", false],
-          ["Java", 11, "AI Chatbot", true],
-          ["Java", 12, "Social Media App", true],
+          ["Java", 11, "AI Chatbot", false],
+          ["Java", 12, "Social Media App", false],
           ["C++", 1, "Student Attendance", false],
           ["C++", 2, "Railway Ticket Reservation", false],
           ["C++", 3, "Expense Tracker", false],
@@ -929,7 +929,7 @@
 
         var PILLARS = [
           { lang: "C", count: 10, flagships: 2, x: -3.3, base: new THREE.Color(0x075985), top: new THREE.Color(0x38bdf8) },
-          { lang: "Java", count: 12, flagships: 2, x: 0, base: new THREE.Color(0x9a3412), top: new THREE.Color(0xfb923c) },
+          { lang: "Java", count: 12, flagships: 0, x: 0, base: new THREE.Color(0x9a3412), top: new THREE.Color(0xfb923c) },
           { lang: "C++", count: 10, flagships: 3, x: 3.3, base: new THREE.Color(0x5b21b6), top: new THREE.Color(0xa78bfa) }
         ];
         var GOLD = 0xfacc15;
